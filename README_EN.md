@@ -10,7 +10,7 @@ I'm a passionate **Frontend Developer** based in Japan, with a strong interest i
 - **3+ years** of professional experience in frontend and UI development
 - **1.5 years** as a UI Programmer on AAA game projects
 - Frontend Engineer working with **React, TypeScript, and Yii2 (PHP)**
-- Living in Japan since 2023 • JLPT N3 • Awaiting JLPT N2 (July 2026) results
+- Living in Japan since 2023 • JLPT N3 • preparing for JLPT N2
 - Experienced in collaborating with international and cross-functional teams
 
 ---
@@ -87,6 +87,7 @@ I'm a passionate **Frontend Developer** based in Japan, with a strong interest i
 - Internal documentation
 - MySQL migrations
 - Multilingual applications
+- AI-assisted development with coding agents (Claude, Codex): task design, code review and verification
 ---
 
 ## 📈 Highlights
@@ -105,7 +106,7 @@ I'm a passionate **Frontend Developer** based in Japan, with a strong interest i
 - Advanced React
 - System Design
 - Clean Architecture
-- Japanese (JLPT N2) • Awaiting JLPT N2 (July 2026) results
+- Japanese (preparing for JLPT N2)
 ---
 
 ## 📫 Contact Me
